@@ -4,9 +4,23 @@ Upload a resume, paste a job description, and see how well they match: a score o
 
 **FastAPI · Sentence Transformers · scikit-learn · Next.js 15 · TypeScript · Tailwind CSS**
 
-![Home page](docs/home.png)
+## Screenshots
 
-![Analysis result](docs/result.png)
+<table>
+  <tr>
+    <td width="50%"><img src="docs/home.png" alt="Home page"><p align="center"><b>Home page</b></p></td>
+    <td width="50%"><img src="docs/upload.png" alt="Resume upload"><p align="center"><b>Resume upload</b></p></td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="50%"><img src="docs/result.png" alt="Match score"><p align="center"><b>Match score</b></p></td>
+    <td width="50%"><img src="docs/skills.png" alt="Skill comparison"><p align="center"><b>Skill comparison</b></p></td>
+  </tr>
+</table>
+
+Screens shown with a made-up sample resume.
 
 ## How the score works
 
